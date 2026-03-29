@@ -1,0 +1,135 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── CSS custom properties ─────────────────────────────────── */
+:root {
+  --color-black:      #050505;
+  --color-white:      #ffffff;
+  --color-defense:    #1a8cff;
+  --color-defense-dk: #0f6fd4;
+  --color-energy:     #ff9d2a;
+  --color-energy-dk:  #e07800;
+  --color-gray-line:  rgba(255, 255, 255, 0.12);
+  --radius-card:      18px;
+}
+
+/* ── Base resets ───────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-black);
+  color: var(--color-white);
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Keyframes ─────────────────────────────────────────────── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* ── Utility ───────────────────────────────────────────────── */
+.animate-fade-up {
+  animation: fadeUp 0.7s ease both;
+}
+
+.grain-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  background-size: 180px;
+}
+
+/* ── Homepage layout ───────────────────────────────────────── */
+.home-page {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background:
+          radial-gradient(ellipse 60% 50% at 25% 50%, rgba(26,140,255,0.07) 0%, transparent 70%),
+          radial-gradient(ellipse 60% 50% at 75% 50%, rgba(255,140,30,0.05) 0%, transparent 70%),
+          #050505;
+}
+
+.home-main {
+  position: relative;
+  z-index: 10;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  padding: 28px 40px 32px;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  width: 100%;
+  max-width: 1200px;
+  height: 100%;
+  max-height: 580px;
+}
+
+/* ── Tablet ≤ 900px ─────────────────────────────────────────── */
+@media (max-width: 900px) {
+  .home-page {
+    height: auto;
+    min-height: 100vh;
+    overflow: visible;
+  }
+
+  .home-main {
+    padding: 20px 24px 28px;
+  }
+
+  .cards-grid {
+    max-height: none;
+    height: auto;
+    gap: 14px;
+  }
+}
+
+/* ── Mobile ≤ 600px ─────────────────────────────────────────── */
+@media (max-width: 600px) {
+  .home-page {
+    height: auto;
+    min-height: 100vh;
+    overflow: visible;
+  }
+
+  .home-main {
+    padding: 16px;
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    max-height: none;
+  }
+}
