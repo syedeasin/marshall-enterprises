@@ -35,7 +35,7 @@ export const BUSINESSES: BusinessConfig[] = [
     href: "http://marshallenco.com/",
     cta: "Visit Marshall Energy",
     heroImage: "/images/energy/marshall-energy-bg.png",
-    logo: "/images/logos/marshallDefenseLogo.png",
+    logo: "/images/energy/MarshallEnterprisesLogo.png",
   },
 ];
 

@@ -11,7 +11,6 @@ const TICKER_IMAGES = [
 ];
 
 const STATS = [
-    { value: "40+", label: "Years of Experience" },
     { value: "60+", label: "Countries Served" },
     { value: "500+", label: "Enterprise Clients" },
     { value: "98%", label: "Client Retention Rate" },
