@@ -56,6 +56,34 @@ body {
   background-size: 180px;
 }
 
+/* ── Image ticker ──────────────────────────────────────────── */
+@keyframes ticker {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+.ticker-track {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 12px;
+  width: max-content;
+  animation: ticker 40s linear infinite;
+  will-change: transform;
+}
+
+.ticker-track:hover {
+  animation-play-state: paused;
+}
+
+/* ── Stats grid ────────────────────────────────────────────── */
+.capabilities-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
 /* ── Homepage layout ───────────────────────────────────────── */
 .home-page {
   position: relative;
