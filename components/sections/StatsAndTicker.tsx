@@ -93,7 +93,7 @@ export default function StatsAndTicker() {
         @media (max-width: 768px) {
           .sat-two-col {
             grid-template-columns: 1fr;
-            gap: 24px;
+            gap: 0px;
           }
           .sat-stat-item {
             min-width: 140px;
