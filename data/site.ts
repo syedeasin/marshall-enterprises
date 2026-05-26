@@ -4,7 +4,7 @@ export const SITE = {
   name: "Marshall Enterprises",
   tagline: "Resourcing Made Easy",
   description: "Marshall Enterprises operates two world-class businesses: Marshall Defense and Marshall Energy.",
-  url: "https://marshallenterprises.com",
+  url: "https://marshallenterprisesgroup.com/",
   ogImage: "/og-image.jpg",
   email: "info@marshallenterprises.com",
 };
